@@ -33,6 +33,8 @@ Tested with TalkBack. It does not depend on the phone brand.
 3. Android may show a Play Protect "unknown developer" warning, because the app is not on Google Play yet.
 4. Settings > Accessibility > SayGo > turn it on.
 
+The only official download is the SayGo release published on [SamuelRebolledo's GitHub](https://github.com/SamuelRebolledo/SayGo/releases). Verify the APK's SHA-256 checksum before installing: `14e6357ef5cd08a82b39c4e3e94cfa2a1c4337ea6b423af4db0603ab62bfc711`.
+
 ## Other screen readers
 Want it on another screen reader? Write to me:
 - WhatsApp: +58 416 450 3996
